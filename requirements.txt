@@ -1,0 +1,16 @@
+SpeechRecognition
+pyaudio
+pywin32
+google-generativeai
+requests
+pyautogui
+pycaw
+screen-brightness-control
+psutil
+spacy
+playsound==1.2.2
+pvporcupine
+newsapi-python
+pyjokes
+pywhatkit
+pyperclip
